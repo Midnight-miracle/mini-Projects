@@ -17,10 +17,3 @@ mechanisms
 • Applied concepts of arrays, loops, and conditional statements 
 across projects  
 • Focused on structured programming and problem-solving  
-
-#To-Do List Web Application: HTML, CSS, JavaScript 
-
-• Developed a dynamic task management application with add and 
-delete functionality  
-• Implemented real-time updates using DOM manipulation  
-• Designed a responsive and user-friendly interface
